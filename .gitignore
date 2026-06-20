@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project runtime
+saves/best_times.json
+assets/*.jpg
+assets/*.png
+sounds/*.wav
+sounds/*.mp3
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
